@@ -5,9 +5,9 @@
 I'm a Computer Science + Education student at UIUC. I build backend systems and
 useful software at the intersection of learning, health, and human work.
 
-[Website](https://JamesWeng0428.github.io) ·
-[Resume](https://JamesWeng0428.github.io/resume) ·
-[Writing](https://JamesWeng0428.github.io/blog) ·
+[Website](https://wengzhiheng.com) ·
+[Resume](https://wengzhiheng.com/resume) ·
+[Writing](https://wengzhiheng.com/blog) ·
 [LinkedIn](https://www.linkedin.com/in/JamesWeng0428)
 
 ## Selected work
@@ -42,9 +42,9 @@ useful software at the intersection of learning, health, and human work.
 I write short essays about growth, responsibility, learning, and the strange
 business of becoming an adult.
 
-- [On University Credentials, and What Outlives Them](https://JamesWeng0428.github.io/blog/credential-collapse-and-my-niece/)
-- [Be Responsible](https://JamesWeng0428.github.io/blog/be-responsible/)
-- [About READY](https://JamesWeng0428.github.io/blog/about-ready/)
+- [On University Credentials, and What Outlives Them](https://wengzhiheng.com/blog/credential-collapse-and-my-niece/)
+- [Be Responsible](https://wengzhiheng.com/blog/be-responsible/)
+- [About READY](https://wengzhiheng.com/blog/about-ready/)
 
 ## Beyond code
 
